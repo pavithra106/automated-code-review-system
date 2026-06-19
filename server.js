@@ -50,7 +50,9 @@ app.post("/review", async (req, res) => {
         res.status(500).json({ error: error.message });
     }
 });
-
+app.get("/", (req, res) => {
+    res.send("Server is running!");
+});
 // server start
 const PORT = process.env.PORT || 5000;
 

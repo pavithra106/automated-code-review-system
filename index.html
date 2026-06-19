@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Automated Code Review System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>🤖 Automated Code Review System</h1>
+
+    <textarea
+        id="code"
+        placeholder="Paste your code here..."
+    ></textarea>
+
+    <button onclick="reviewCode()">
+        Review Code
+    </button>
+
+    <h2>Review Result</h2>
+
+    <div id="output">
+        Your AI review will appear here...
+    </div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+</html>
